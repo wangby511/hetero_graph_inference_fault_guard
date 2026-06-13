@@ -1,0 +1,5 @@
+device_id,kind,throughput,memory_gb,energy_per_compute,failure_prob,bandwidth_factor
+cpu_general,CPU,0.85,32.0,1.15,0.004,0.7
+gpu_dense,GPU,3.3,24.0,0.72,0.012,1.2
+accel_embedding,CUSTOM_ACCEL,2.45,16.0,0.55,0.018,1.45
+gpu_reserve,GPU,2.7,20.0,0.8,0.007,1.05
